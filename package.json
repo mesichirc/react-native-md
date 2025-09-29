@@ -1,0 +1,16 @@
+{
+  "name": "rn-md",
+  "version": "1.0.0",
+  "main": "src/index.tsx",
+  "description": "SMReact-native-md",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "files": [
+    "ios",
+    "android",
+    "src",
+    "react-native-md.podspec"
+  ]
+}
